@@ -55,7 +55,7 @@ OK: `https://localhost:8443`
 
 I have tried the following but I suspect there is an underlying problem with my OS setup.
 * Try deleting the Moby Linux image.
-* Check for multiple Hyper-V Virtual Ethernet Adapters IN DEVICE MANAGER.
+* Check for multiple Hyper-V Virtual Ethernet Adapters in Device Manager.
 
 If an SSL connection 'breaks' (eg. times out, fails to connect, is unresponsive) it may cause all subsequent SSL
 connections to timout. The only way around this is to restart the PC.
