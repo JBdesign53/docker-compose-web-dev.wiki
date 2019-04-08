@@ -49,8 +49,9 @@ COMMANDS:
 
 HTTPS IS NOT WORKING ON MY DEV PC. THIS WORKS ON OTHER WINDOWS INSTALLATIONS AND UBUNTU.
 
-FAIL: https://localhost
-OK:   https://localhost:8443
+FAIL: `https://localhost`
+
+OK: `https://localhost:8443`
 
 I have tried the following but I suspect there is an underlying problem with my OS setup.
 * Try deleting the Moby Linux image.
