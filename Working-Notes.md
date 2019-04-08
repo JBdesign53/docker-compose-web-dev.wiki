@@ -1,11 +1,12 @@
-https://www.cloudreach.com/blog/containerize-this-php-apache-mysql-within-docker-containers/
-http://www.inanzzz.com/index.php/post/su76/creating-apache-mysql-and-php-fpm-containers-for-a-web-application-with-docker-compose
-https://github.com/sprintcube/docker-compose-lamp/tree/7.1.x
+## Useful links:
+* https://www.cloudreach.com/blog/containerize-this-php-apache-mysql-within-docker-containers/
+* http://www.inanzzz.com/index.php/post/su76/creating-apache-mysql-and-php-fpm-containers-for-a-web-application-with-docker-compose
+* https://github.com/sprintcube/docker-compose-lamp/tree/7.1.x
 
 Remove Hyper-V Virtual Ethernet Adapters
-https://serverfault.com/questions/584316/how-to-delete-hyper-v-virtual-switch-extensions-adapters-from-device-manager
+* https://serverfault.com/questions/584316/how-to-delete-hyper-v-virtual-switch-extensions-adapters-from-device-manager
 
-TODO:
+## Todo:
 * Reduce size of docker images. yum install htop uses 150 MB!
 * Force HTTP to HTTPS using httpd-local.conf. Maybe.
 * Fix PHP 7 and XDebug install error
@@ -14,7 +15,7 @@ TODO:
 * Save database info to a volume
 * PhpMyAdmin setup
 
-DONE:
+## Done:
 * HTTPS
 * Modify httpd.conf and httpd-local.conf to use port 80
 * Appears to be using Debian/Ubuntu! Change to use Centos!!!
@@ -29,7 +30,7 @@ DONE:
 * Output Apache errors to stdout
 * Consider installing MariaDB into a separate container
 
-COMMANDS:
+## Docker Compose Commands:
 * docker-compose up --build
 * docker images
 
@@ -46,6 +47,8 @@ COMMANDS:
 * docker cp centos:/etc/httpd/conf/httpd.conf /out
 * docker cp centos:/etc/httpd/conf.d/ssl.conf /out
 
+
+## HTTPS Issue:
 
 HTTPS IS NOT WORKING ON MY DEV PC. THIS WORKS ON OTHER WINDOWS INSTALLATIONS AND UBUNTU.
 
