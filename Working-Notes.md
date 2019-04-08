@@ -6,45 +6,45 @@ Remove Hyper-V Virtual Ethernet Adapters
 https://serverfault.com/questions/584316/how-to-delete-hyper-v-virtual-switch-extensions-adapters-from-device-manager
 
 TODO:
-  HTTPS
-  Reduce size of docker images. yum install htop uses 150 MB!
-  Force HTTP to HTTPS using httpd-local.conf. Maybe.
-  Fix PHP 7 and XDebug install error
-  Create valid php.ini file with complete settings
-  Install PHP modules
-  Save database info to a volume
-  PhpMyAdmin setup
+* Reduce size of docker images. yum install htop uses 150 MB!
+* Force HTTP to HTTPS using httpd-local.conf. Maybe.
+* Fix PHP 7 and XDebug install error
+* Create valid php.ini file with complete settings
+* Install PHP modules
+* Save database info to a volume
+* PhpMyAdmin setup
 
 DONE:
-  Modify httpd.conf and httpd-local.conf to use port 80
-  Appears to be using Debian/Ubuntu! Change to use Centos!!!
-  Consider Alpine, Centos 7 vs Apache.
-  Install nano, htop
-  SSH to Docker container
-  Use environment variable to set web path. May not be needed.
-  Show PHP errors
-  Enable x-debug
-  Mount web files
-  Enable Apache modules eg. rewrite
-  Output Apache errors to stdout
-  Consider installing MariaDB into a separate container
+* HTTPS
+* Modify httpd.conf and httpd-local.conf to use port 80
+* Appears to be using Debian/Ubuntu! Change to use Centos!!!
+* Consider Alpine, Centos 7 vs Apache.
+* Install nano, htop
+* SSH to Docker container
+* Use environment variable to set web path. May not be needed.
+* Show PHP errors
+* Enable x-debug
+* Mount web files
+* Enable Apache modules eg. rewrite
+* Output Apache errors to stdout
+* Consider installing MariaDB into a separate container
 
 COMMANDS:
-  docker-compose up --build
-  docker images
+* docker-compose up --build
+* docker images
 
-  docker ps
-  docker volume ls
+* docker ps
+* docker volume ls
 
-  docker system prune -a
-  docker system prune --volumes
+* docker system prune -a
+* docker system prune --volumes
 
-  docker exec -it 78fa6ca2532e sh
-  docker exec -it 6382c9e3942d bash -l
-  docker exec -it centos bash -l
+* docker exec -it 78fa6ca2532e sh
+* docker exec -it 6382c9e3942d bash -l
+* docker exec -it centos bash -l
 
-  docker cp centos:/etc/httpd/conf/httpd.conf /out
-  docker cp centos:/etc/httpd/conf.d/ssl.conf /out
+* docker cp centos:/etc/httpd/conf/httpd.conf /out
+* docker cp centos:/etc/httpd/conf.d/ssl.conf /out
 
 
 HTTPS IS NOT WORKING ON MY DEV PC. THIS WORKS ON OTHER WINDOWS INSTALLATIONS AND UBUNTU.
