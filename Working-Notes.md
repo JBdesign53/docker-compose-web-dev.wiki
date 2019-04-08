@@ -61,6 +61,9 @@ connections to timout. The only way around this is to restart the PC.
 I don't know how to work out if this situation has arisen.
 
 https://serverfault.com/questions/472390/cant-make-httpd-use-correct-ssl
+
 It appears that httpd-ssl.conf isn't required for port https://localhost:8443 to work. Why???
+
 BUT SSL keys (openssl) must be generated for 8443 to work.
+
 Is port 443 open in firewall, SELinux? Port 8443?
