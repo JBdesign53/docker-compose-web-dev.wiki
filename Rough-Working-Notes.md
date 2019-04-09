@@ -7,6 +7,7 @@ Remove Hyper-V Virtual Ethernet Adapters
 * https://serverfault.com/questions/584316/how-to-delete-hyper-v-virtual-switch-extensions-adapters-from-device-manager
 
 ## Todo:
+* Add .htaccess file to prevent access to README.md, docker-compose.yml, /docker/.
 * Optimise docker layers eg. combine RUN commands. `yum install htop` uses 150 MB!
 * Force HTTP to HTTPS using httpd-local.conf. Maybe.
 * Fix PHP 7 and XDebug install error
