@@ -7,16 +7,13 @@ Remove Hyper-V Virtual Ethernet Adapters
 * https://serverfault.com/questions/584316/how-to-delete-hyper-v-virtual-switch-extensions-adapters-from-device-manager
 
 ## Todo:
-* Add .htaccess file to prevent access to README.md, docker-compose.yml, /docker/.
 * Optimise docker layers eg. combine RUN commands. `yum install htop` uses 150 MB!
-* Force HTTP to HTTPS using httpd-local.conf. Maybe.
 * Fix PHP 7 and XDebug install error
 * Create valid php.ini file with complete settings
 * Install PHP modules
-* Save database info to a volume
-* PhpMyAdmin setup
 
 ## Done:
+* Allow different websites to use different versions of PHP
 * HTTPS
 * Modify httpd.conf and httpd-local.conf to use port 80
 * Appears to be using Debian/Ubuntu! Change to use Centos!!!
@@ -30,6 +27,12 @@ Remove Hyper-V Virtual Ethernet Adapters
 * Enable Apache modules eg. rewrite
 * Output Apache errors to stdout
 * Consider installing MariaDB into a separate container
+
+## Won't do:
+* Add .htaccess file to prevent access to README.md, docker-compose.yml, /docker/.
+* Force HTTP to HTTPS using httpd-local.conf. Maybe.
+* Save database info to a volume
+* PhpMyAdmin setup
 
 ## Docker Compose Commands:
 * docker-compose up --build
