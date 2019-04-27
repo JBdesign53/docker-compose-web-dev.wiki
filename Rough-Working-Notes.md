@@ -7,10 +7,13 @@ Remove Hyper-V Virtual Ethernet Adapters
 * https://serverfault.com/questions/584316/how-to-delete-hyper-v-virtual-switch-extensions-adapters-from-device-manager
 
 ## Todo:
+* Update README with new multi-PHP instructions
+* Remove duplicate calls to activate Apache module
+* Install PHP 7.1
 * Optimise docker layers eg. combine RUN commands. `yum install htop` uses 150 MB!
 * Fix PHP 7 and XDebug install error
-* Create valid php.ini file with complete settings
-* Install PHP modules
+* Create php.ini file with complete settings
+* Install additional PHP modules
 
 ## Done:
 * Allow different websites to use different versions of PHP
