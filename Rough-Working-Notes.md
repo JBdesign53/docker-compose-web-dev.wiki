@@ -7,6 +7,7 @@ Remove Hyper-V Virtual Ethernet Adapters
 * https://serverfault.com/questions/584316/how-to-delete-hyper-v-virtual-switch-extensions-adapters-from-device-manager
 
 ## Todo:
+* Change name of repository to flag use of multiple PHP versions
 * Update README with new multi-PHP instructions
 * Remove duplicate calls to activate Apache module
 * Install PHP 7.1
