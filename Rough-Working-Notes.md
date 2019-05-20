@@ -45,8 +45,9 @@ Remove Hyper-V Virtual Ethernet Adapters
 * docker ps
 * docker volume ls
 
-* docker system prune -a
+* docker container prune
 * docker system prune --volumes
+* docker system prune -a
 
 * docker exec -it 78fa6ca2532e sh
 * docker exec -it 6382c9e3942d bash -l
