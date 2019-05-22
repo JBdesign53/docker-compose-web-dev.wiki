@@ -9,15 +9,14 @@ Remove Hyper-V Virtual Ethernet Adapters
 ## Todo:
 * Change name of repository to flag use of multiple PHP versions
 * Update README with new multi-PHP instructions
-* Remove duplicate calls to activate Apache module
-* Install PHP 7.1
 * Optimise docker layers eg. combine RUN commands. `yum install htop` uses 150 MB!
-* Fix PHP 7 and XDebug install error
 * Create php.ini file with complete settings
 * Install additional PHP modules
 
 ## Done:
+* Fix PHP 7 and XDebug install error
 * Allow different websites to use different versions of PHP
+* Remove duplicate calls to activate Apache module
 * HTTPS
 * Modify httpd.conf and httpd-local.conf to use port 80
 * Appears to be using Debian/Ubuntu! Change to use Centos!!!
@@ -33,6 +32,7 @@ Remove Hyper-V Virtual Ethernet Adapters
 * Consider installing MariaDB into a separate container
 
 ## Won't do:
+* Install PHP 7.1
 * Add .htaccess file to prevent access to README.md, docker-compose.yml, /docker/.
 * Force HTTP to HTTPS using httpd-local.conf. Maybe.
 * Save database info to a volume
