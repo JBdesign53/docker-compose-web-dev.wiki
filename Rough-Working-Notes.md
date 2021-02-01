@@ -57,6 +57,13 @@ Remove Hyper-V Virtual Ethernet Adapters
 * docker cp centos:/etc/httpd/conf.d/ssl.conf /out
 
 
+## MSMTP mail() Testing
+
+* docker exec -it php73 bash -l
+* echo "Subject: Hello this is an MSMTP CLI test email" | msmtp jeff.busch@webcentralgroup.com.au -v
+* php -r "mail('jeff.busch@webcentralgroup.com.au','Test Mail from PHP CLI','This is a test mail from the PHP CLI, let me know if this works.');"
+
+
 ## HTTPS Issue:
 
 HTTPS IS NOT WORKING ON MY DEV PC. THIS WORKS ON OTHER WINDOWS INSTALLATIONS AND UBUNTU.
