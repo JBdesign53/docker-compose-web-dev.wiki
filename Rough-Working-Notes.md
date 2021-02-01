@@ -60,8 +60,8 @@ Remove Hyper-V Virtual Ethernet Adapters
 ## MSMTP mail() Testing
 
 * docker exec -it php73 bash -l
-* echo "Subject: Hello this is an MSMTP CLI test email" | msmtp jeff.busch@webcentralgroup.com.au -v
-* php -r "mail('jeff.busch@webcentralgroup.com.au','Test Mail from PHP CLI','This is a test mail from the PHP CLI, let me know if this works.');"
+* echo "Subject: Hello this is an MSMTP CLI test email" | msmtp name@hostname.com.au -v
+* php -r "mail('name@hostname.com.au','Test Mail from PHP CLI','This is a test mail from the PHP CLI, let me know if this works.');"
 
 
 ## HTTPS Issue:
